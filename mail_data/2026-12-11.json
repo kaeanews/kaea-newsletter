@@ -1,0 +1,154 @@
+{
+  "no": "1211",
+  "date": "2026-12-11",
+  "dow": "금",
+  "summary": "배터리 재활용, 충전 인프라 확충, 구독제 활성화",
+  "daily": {
+    "자동차 LCA 사업 뉴스": [
+      {
+        "title": "[단독] 핀란드 '포르툼', 폐 車배터리에서 고순도 니켈·코발트·리튬 회수 기술 특허 획득",
+        "source": "비즈월드",
+        "date": "12.9",
+        "summary": "핀란드 에너지기업 포르툼이 폐배터리에서 회수한 니켈·코발트·리튬을 배터리 제조에 바로 쓸 수 있는 품질의 소재 3종으로 만들어 고객사 평가용 샘플을 생산했음. 이 기술로 미국·중국 특허도 취득했음.",
+        "url": "http://www.bizwnews.com/news/articleView.html?idxno=154605"
+      },
+      {
+        "title": "국회, 녹색철강 수요 키울 인센티브 모색…'자동차'로 시장 여는 방안 토론",
+        "source": "철강금속신문",
+        "date": "12.9",
+        "summary": "국회에서 12월 15일 오후 2시, 자동차 산업을 통한 저탄소 철강 수요 창출 인센티브를 논의하는 토론회가 열림.",
+        "url": "https://www.snmnews.com/news/articleView.html?idxno=578521"
+      },
+      {
+        "title": "EU, 역내 재활용에 1.3배 가점···포스코·성일하이텍 '비상'",
+        "source": "시사저널e",
+        "date": "12.9",
+        "summary": "EU가 역내에서 재활용한 배터리 원료에 1.3배 가점을 주는 방안을 추진하면서, 유럽에서 전처리하고 한국에서 정련하는 포스코·성일하이텍 등 국내 업체가 재생원료 의무비율을 맞추는 데 불리해질 수 있음.",
+        "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425672"
+      }
+    ],
+    "전기·수소차 뉴스 - 협회 사업 관련 뉴스": [
+      {
+        "title": "[산업 직썰] 전기차값 낮추고 신차 쏟아지는데…충전 인프라는 '뒷걸음'",
+        "source": "직썰",
+        "date": "12.10",
+        "summary": "신규 급속충전기 구축이 2023년 1만3000여 기에서 지난해 8000여 기, 올해 상반기 3000여 기로 줄었음. 충전 지원 예산 집행률도 2023년 95.4%에서 지난해 61.1%로 떨어졌음.",
+        "url": "https://www.ziksir.com/news/articleView.html?idxno=156367"
+      },
+      {
+        "title": "서울 아파트 64%…\"전기차 주차 10면도 안돼\"",
+        "source": "이데일리",
+        "date": "12.10",
+        "summary": "서울 공동주택 3,037곳 중 64.3%가 전기차 전용 주차면이 10면 미만이며, 2000년 이전 준공 단지는 4곳 중 1곳꼴로 아예 없었음.",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01954886645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+        "title": "울산 수소충전소 2곳 국비 공모 선정…내년까지 21곳으로 확충",
+        "source": "문화일보",
+        "date": "12.10",
+        "summary": "울산시 수소충전소 2곳이 국비 공모에 선정돼 총 160억 원이 투입되며, 지역 수소충전소는 내년까지 21곳으로 늘어남.",
+        "url": "https://www.munhwa.com/article/11637617?ref=naver"
+      }
+    ],
+    "전기·수소차 뉴스 - 업계 동향": [
+      {
+        "title": "할부보다 정말 나을까···전기차 '배터리 구독제' 득실 따져보니",
+        "source": "여성경제신문",
+        "date": "12.10",
+        "summary": "정부가 2027년 1월부터 국산 전기차 2,000대로 배터리 구독제 실증에 나서는 가운데, 초기 부담은 줄지만 오래 쓰면 구독료 총액이 배터리값을 넘을 수 있다는 지적이 나옴.",
+        "url": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262135"
+      },
+      {
+        "title": "중·대형차 온실가스 배출량 산정체계 개편…수송부문 탄소관리 강화",
+        "source": "에너지데일리",
+        "date": "12.10",
+        "summary": "이학영 의원이 화물차 등 중·대형차 온실가스를 운송 중량 기준으로도 산정하고, 이륜차 배출가스 검사를 국토부 검사로 넘기는 대기환경보전법 개정안을 발의했음.",
+        "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205999"
+      },
+      {
+        "title": "EU 회원국, 韓부품 '유럽산' 포함 두고 합의 불발",
+        "source": "이데일리",
+        "date": "12.10",
+        "summary": "EU 회원국들이 9일 한국·일본산 자동차 부품을 '메이드 인 유럽'으로 인정하는 방안을 논의했지만 합의하지 못했음. 16일 회의에서 다시 합의를 시도할 계획임.",
+        "url": "https://www.edaily.co.kr/News/Read?newsId=01666246645677208&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
+      },
+      {
+        "title": "中 전기차, 수출 폭증에도 글로벌 점유율 하락… '내수 부진·EU 쿼터제' 이중고",
+        "source": "글로벌이코노믹",
+        "date": "12.10",
+        "summary": "중국 완성차 업체의 1~10월 전기차 세계 점유율이 63.7%로 지난해보다 4.7%p 떨어졌음. 해외 출하는 크게 늘었지만 내수가 12.8% 줄어든 영향임.",
+        "url": "https://www.g-enews.com/view.php?ud=2026120919071354990c8c1c064d_1"
+      },
+      {
+        "title": "[1차 순환경제 기본계획]②핵심광물 얻고 EU 장벽도 넘고…다시 짜는 녹색 통상ㆍ공급망",
+        "source": "대한경제",
+        "date": "12.9",
+        "summary": "정부가 '제1차 순환경제 기본계획(2027~2036)'을 발표하며, 폐차 플라스틱·핵심광물을 신차에 다시 쓰는 '카-투-카' 체계와 전기차 폐배터리 회수·이력관리 강화를 추진하기로 했음.",
+        "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091416267420633"
+      },
+      {
+        "title": "EU 내연기관차 규제 또 풀린다…'2035년 판매금지' 사실상 무력화",
+        "source": "뉴스트리",
+        "date": "12.9",
+        "summary": "EU가 2035년 신차 CO₂ 감축 목표를 90%로 낮추고 재생연료·저탄소 철강 상쇄 의무까지 없애는 절충안을 검토 중이며, 11일 장관회의에서 잠정 합의를 추진함.",
+        "url": "https://www.newstree.kr/article/view/ntr202612090012"
+      },
+      {
+        "title": "삼성SDI, 차세대 각형 배터리 기술로 대한민국 기술대상 '대통령상' 수상",
+        "source": "서울경제",
+        "date": "12.9",
+        "summary": "삼성SDI가 전기차용 차세대 각형 배터리 기술로 대한민국 기술대상 대통령상을 받았으며, 세계 최초 톱 터미널 구조로 저항을 30% 이상 낮췄음.",
+        "url": "https://m.sedaily.com/article/20124459"
+      },
+      {
+        "title": "K-배터리 국내 생산 3년 새 반토막…소재산업마저 해외이전 우려",
+        "source": "헤럴드경제",
+        "date": "12.9",
+        "summary": "배터리 3사 국내 생산량이 2022년 대비 48.1% 줄었고, 해외 이전 여파로 양극재 등 소재 산업까지 위축되고 있음.",
+        "url": "https://biz.heraldcorp.com/article/10963803?ref=naver"
+      },
+      {
+        "title": "국내 PHEV 공세…현대차그룹, EREV로 패러다임 전환",
+        "source": "매일일보",
+        "date": "12.9",
+        "summary": "KGM·한국GM·수입차가 국내에 플러그인하이브리드(PHEV)를 잇달아 내놓는 가운데, 현대차그룹은 PHEV 대신 주행거리 연장형 전기차(EREV)를 준비하고 있음.",
+        "url": "https://www.m-i.kr/news/articleView.html?idxno=2020172"
+      },
+      {
+        "title": "인천시, 1조 원 규모 AI 커넥티드카 사업에 친환경 주행 기술 접목 추진",
+        "source": "기호일보",
+        "date": "12.9",
+        "summary": "인천시가 1조 원 규모 AI 커넥티드카 사업에 최적 주행속도를 안내하는 친환경 주행 기술을 접목해, 연비 10.59% 향상과 이산화탄소 9.56% 감축을 노림.",
+        "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043667"
+      },
+      {
+        "title": "글로벌 전기차용 배터리 양극재 적재량 24%↑…LFP가 견인",
+        "source": "연합뉴스",
+        "date": "12.8",
+        "summary": "SNE리서치 조사결과, 올해 1~10월 세계 전기차 배터리 양극재 적재량이 23.8% 늘었고 LFP 비중이 66.8%까지 올랐음. 중국계 점유율은 87.8%로 커진 반면 한국계는 8.6%로 줄었음.",
+        "url": "https://www.yna.co.kr/view/AKR20261208043700003?input=1195m"
+      }
+    ],
+    "회원사 뉴스": [
+      {
+        "title": "\"전기트럭 충전도 메가와트 시대\"…채비, 1.2MW급 충전기 상용화 시동",
+        "source": "지피코리아",
+        "date": "12.10",
+        "summary": "채비가 대형 전기트럭·버스용 메가와트 충전 시스템의 기능시험과 안전점검을 마치고 상용화 준비에 들어갔음. 2027년에는 대구에서 ESS를 결합한 충전 시스템도 실증할 계획임.",
+        "url": "https://www.gpkorea.com/news/articleView.html?idxno=149488"
+      },
+      {
+        "title": "SK시그넷, 주유소 부지 활용 전기차 충전 인프라 확대",
+        "source": "연합뉴스",
+        "date": "12.10",
+        "summary": "SK시그넷이 한국주유소협회와 업무협약을 맺고, 주유소 사업자가 부지만 빌려주는 데 그치지 않고 전기차 충전사업에 직접 참여하는 모델을 추진하기로 했음.",
+        "url": "https://www.yna.co.kr/view/AKR20261210035000003?input=1195m"
+      }
+    ]
+  },
+  "global": {},
+  "source": "stibee",
+  "origin": "api",
+  "email_id": 3743883,
+  "subject": "[DECEMBER.11] 한국자동차환경협회 뉴스 모니터링"
+}
